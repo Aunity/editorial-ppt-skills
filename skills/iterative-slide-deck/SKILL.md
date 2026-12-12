@@ -1,6 +1,7 @@
 ---
 name: iterative-slide-deck
 description: 用编辑式排版、独立子图与 HTML 逐页制作和修改演示稿，核对材料与文案，提供本地预览并交接可编辑 PPTX。适用于“逐页改 PPT”“去掉卡片和 AI 感”“做成杂志风提案”“先做 HTML 看效果”等演示稿任务。
+license: MIT
 ---
 
 # 逐页演示稿工作流

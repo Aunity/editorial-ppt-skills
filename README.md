@@ -51,3 +51,7 @@ python3 -m venv .venv
 参考 [执行指南](skills/template-editable-pptx/references/execution.md)、[场景格式](skills/template-editable-pptx/references/scene-format.md) 和 [SVG 转换范围](skills/template-editable-pptx/references/svg-and-ooxml.md)。示例中的条形图导出为可拆分的形状和原生文字，无内嵌数据工作簿。复杂图片中的文字不会自动变成文本框。字体未嵌入时，请在最终演示设备上复核换行和字形。
 
 把实际项目的原稿、模板和导出文件放在自己的工作目录。仓库中的示例仅使用合成内容。
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)。

@@ -1,6 +1,7 @@
 ---
 name: template-editable-pptx
 description: 将 HTML、结构化版式或现有材料按 PowerPoint 模板制作成可编辑 PPTX，支持编辑式排版，保留原生文字、数值与可拆分图形，并检查渲染和编辑回存。适用于“套模板做 PPT”“文字可编辑”“不要整页截图”等请求。
+license: MIT
 ---
 
 # 模板化可编辑 PPTX
