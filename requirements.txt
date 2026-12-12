@@ -1,0 +1,8 @@
+# Tested together on Python 3.10. Browser, fonts and LibreOffice are installed separately.
+python-pptx==1.0.2
+lxml==6.1.1
+Pillow==12.3.0
+numpy==1.26.4
+fontTools==4.63.0
+PyMuPDF==1.28.0
+playwright==1.61.0

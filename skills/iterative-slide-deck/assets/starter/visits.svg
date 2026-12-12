@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1408 432"
+     font-family="Noto Sans CJK SC, sans-serif" font-size="32" fill="#152f3c">
+  <desc>模拟五个工作日的入馆记录。每人次对应 5 个画布单位，各时段共用零点。</desc>
+  <g data-edit-name="16 至 17 时" transform="translate(0 54)">
+    <text x="0" y="11">16:00–17:00</text>
+    <rect x="242" y="-24" width="300" height="48"/>
+    <text x="566" y="11">60</text>
+  </g>
+  <g data-edit-name="17 至 18 时" transform="translate(0 162)">
+    <text x="0" y="11">17:00–18:00</text>
+    <rect x="242" y="-24" width="450" height="48"/>
+    <text x="716" y="11">90</text>
+  </g>
+  <g data-edit-name="18 至 19 时" transform="translate(0 270)">
+    <text x="0" y="11">18:00–19:00</text>
+    <rect x="242" y="-24" width="700" height="48"/>
+    <text x="966" y="11">140</text>
+  </g>
+  <g data-edit-name="19 至 20 时" transform="translate(0 378)" fill="#bd3c21" font-weight="700">
+    <text x="0" y="11">19:00–20:00</text>
+    <rect x="242" y="-24" width="1050" height="48"/>
+    <text x="1316" y="11">210</text>
+  </g>
+</svg>

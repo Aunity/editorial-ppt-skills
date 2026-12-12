@@ -1,0 +1,70 @@
+:root {
+  --ink: #152f3c;
+  --accent: #bd3c21;
+  --muted: #585858;
+  --rule: #b3b3b3;
+  --display: "Noto Serif CJK SC", serif;
+  --scale: 1;
+  font-family: "Noto Sans CJK SC", sans-serif;
+  color: var(--ink);
+  background: #eee;
+}
+
+* { box-sizing: border-box; }
+body, h1, p, dl, dd { margin: 0; }
+nav { height: 60px; display: flex; align-items: center; justify-content: center; gap: 24px; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 8px; cursor: pointer; }
+button:disabled { color: #777; cursor: default; }
+button:enabled:hover { text-decoration: underline; }
+.deck {
+  position: relative;
+  width: calc(1600px * var(--scale));
+  height: calc(900px * var(--scale));
+  margin: auto;
+}
+.slide {
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 1600px;
+  height: 900px;
+  overflow: hidden;
+  transform: scale(var(--scale));
+  transform-origin: top left;
+  padding: 56px 96px;
+  background: white;
+  font-size: 32px;
+  line-height: 48px;
+}
+.slide[hidden] { display: none; }
+header {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--ink);
+  font-size: 22px;
+  line-height: 32px;
+}
+h1 { font: 700 72px/96px var(--display); }
+.note { font-size: 24px; line-height: 40px; color: var(--muted); }
+.opening h1 { margin-top: 103px; font-size: 120px; line-height: 152px; }
+.finding { position: absolute; top: 408px; left: 928px; }
+.figure { color: var(--accent); font: 700 216px/272px var(--display); margin-bottom: 24px; }
+.finding .note { margin-top: 16px; }
+.evidence h1 { margin-top: 63px; }
+.evidence .note { margin-top: 16px; }
+.evidence img { display: block; width: 1408px; height: 432px; margin-top: 56px; }
+.decision h1 { margin-top: 71px; font-size: 96px; line-height: 128px; }
+.decision h1 span { color: var(--accent); }
+.reason { margin-top: 40px; }
+dl { position: absolute; left: 600px; right: 96px; top: 488px; }
+dl div { display: grid; grid-template-columns: 176px 1fr; padding: 15px 0 16px; border-top: 1px solid var(--rule); }
+dt { font-weight: 700; }
+body.export nav { display: none; }
+body.export .deck { margin: 0; }
+@media print {
+  @page { size: 1600px 900px; margin: 0; }
+  nav { display: none; }
+  .deck { width: 1600px; height: auto; margin: 0; }
+  .slide, .slide[hidden] { position: relative; display: block; transform: none; page-break-after: always; }
+  .slide:last-child { page-break-after: auto; }
+}

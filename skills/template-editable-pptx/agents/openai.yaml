@@ -1,0 +1,4 @@
+interface:
+  display_name: "模板化可编辑 PPTX"
+  short_description: "按模板制作可编辑 PPTX，检查编辑式版面、原生文字、图形及实际渲染"
+  default_prompt: "使用 $template-editable-pptx 将已定稿内容按指定模板生成可编辑 PPTX，并检查实际渲染。"

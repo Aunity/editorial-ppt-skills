@@ -1,0 +1,4 @@
+interface:
+  display_name: "逐页演示稿工作流"
+  short_description: "用编辑式排版和独立子图逐页制作 HTML 演示稿，核对证据并交接可编辑 PPTX"
+  default_prompt: "使用 $iterative-slide-deck 将我的材料做成可逐页预览和迭代的演示稿，沿用已确认的设计。"

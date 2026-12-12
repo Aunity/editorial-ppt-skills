@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>社区图书馆延时开放提案 · 合成示例</title>
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+  <nav aria-label="翻页">
+    <button id="prev">上一页</button>
+    <span id="page-count" aria-live="polite"></span>
+    <button id="next">下一页</button>
+  </nav>
+  <main class="deck">
+    <section class="slide opening" id="slide-1" data-slide="1" aria-labelledby="title-1">
+      <header><span>社区图书馆　/　延时开放提案</span><span>模拟数据　　01</span></header>
+      <h1 id="title-1">八点闭馆，<br>会不会太早？</h1>
+      <div class="finding">
+        <p class="figure" data-edit-name="闭馆前一小时占比">42%</p>
+        <p>最后一小时的入馆人次占比</p>
+        <p class="note">统计五个工作日，每天从下午四点到晚上八点。</p>
+      </div>
+    </section>
+    <section class="slide evidence" id="slide-2" data-slide="2" aria-labelledby="title-2">
+      <header><span>社区图书馆　/　入馆记录</span><span>模拟数据　　02</span></header>
+      <h1 id="title-2">越接近闭馆，入馆人次越多</h1>
+      <p class="note">五个工作日的下午四点到晚上八点共记录 500 人次，其中 210 人次在最后一小时入馆。</p>
+      <img src="visits.svg" data-edit-name="按时段统计的入馆人次"
+           alt="四点至八点，逐小时入馆人次依次为 60、90、140、210。">
+    </section>
+    <section class="slide decision" id="slide-3" data-slide="3" aria-labelledby="title-3">
+      <header><span>社区图书馆　/　试行建议</span><span>合成示例　　03</span></header>
+      <h1 id="title-3">先试行<span>两周</span>，再决定</h1>
+      <p class="reason">入馆记录只能说明读者何时到馆。<br>有多少人愿意留到八点以后，还需要观察。</p>
+      <dl>
+        <div><dt>开放时间</dt><dd>工作日开放到晚上九点，比平时晚一小时。</dd></div>
+        <div><dt>每晚记录</dt><dd>八点时的在馆人数、此后新入馆的人次，<br>以及工作人员增加的工时。</dd></div>
+        <div><dt>试行结束</dt><dd>结合晚间使用情况和人力成本，<br>决定是否保留延长的这一小时。</dd></div>
+      </dl>
+    </section>
+  </main>
+  <script src="viewer.js"></script>
+</body>
+</html>
